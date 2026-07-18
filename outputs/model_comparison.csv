@@ -1,0 +1,6 @@
+model,roc_auc,pr_auc,recall,f1
+1. Random Forest (baseline),0.786,0.5141,0.6929,0.5189
+2a. XGBoost (class-weighted),0.7817,0.5138,0.6609,0.5163
+2b. LightGBM (class-weighted),0.786,0.5177,0.6855,0.5289
+3. Stacked ensemble (LogReg + RF + XGBoost),0.7879,0.5171,0.3464,0.4498
+4. Recall-tuned voting ensemble (SVM + RF + XGBoost),0.7874,0.517,0.8034,0.4877

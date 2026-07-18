@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk -F, 'NR>1{c[$NF]++} END{for\\(k in c\\) print k, c[k]}' './Customer Churn new.csv')",
+      "Bash(python -c \"import sklearn; print\\('sklearn', sklearn.__version__\\)\")",
+      "Bash(python -c \"import xgboost; print\\('xgboost', xgboost.__version__\\)\")",
+      "Bash(python -c \"import lightgbm; print\\('lightgbm', lightgbm.__version__\\)\")",
+      "Bash(python -c \"import pandas; print\\('pandas', pandas.__version__\\)\")"
+    ]
+  }
+}
